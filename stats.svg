@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Edu Morales&#39; GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 49, Total Commits  : 2216, Total PRs: 269, Total Issues: 12, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 49, Total Commits  : 2217, Total PRs: 269, Total Issues: 12, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 93.13360421613895;
+        stroke-dashoffset: 93.12735707822546;
       }
     }
   
